@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Inkwalk — Plotter language</title>
+    <meta
+      name="description"
+      content="Change a number and run the pen. Every line begins at the center of the page."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>Inkwalk<small>Plotter language</small></header>
+      <h1>Write a drawing.</h1>
+      <p>
+        Change a number and run the pen. Every line begins at the center of the
+        page.
+      </p>
+      <section>
+        <aside>
+          <small>Sketchbook</small
+          ><select id="preset" aria-label="Sketch"></select
+          ><textarea
+            rows="11"
+            id="code"
+            spellcheck="false"
+            aria-label="Program"
+          ></textarea
+          ><button class="primary" id="run">▶ Run sketch</button
+          ><button id="save">Download PNG ↓</button>
+          <details>
+            <summary>Command guide</summary>
+            Move with go pixels. Turn clockwise with turn degrees. Use ink
+            #rrggbb for color. Nest commands in repeat count [ … ].
+          </details>
+        </aside>
+        <canvas
+          id="art"
+          width="1100"
+          height="950"
+          aria-label="Pen drawing"
+        ></canvas>
+      </section>
+      <footer>
+        <span id="status" role="status"></span
+        ><a href="https://github.com/ChaeBaee/inkwalk">View source ↗</a>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
